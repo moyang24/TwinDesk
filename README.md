@@ -2,13 +2,19 @@
 
 Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按项目或独立对话工作，也能把一件事交给多位成员分工、复核。
 
-**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.10 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.10/TwinDesk-2.13.10-source.zip)
+**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.11 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.11/TwinDesk-2.13.11-source.zip)
 
 ## 第一次使用
 
 1. 在 Releases 的 Assets 区下载名称以 `-clean-win-x64.zip` 结尾的分享包。解压到可写文件夹，双击其中的 TwinDesk 程序。需要 Microsoft Edge WebView2，Windows 11 通常已安装。
 2. 点左下角「已用 → 新机配置」，选择 [Codex CLI](https://developers.openai.com/codex/cli/) 或 [Antigravity CLI](https://antigravity.google/docs/getting-started/)。安装后点「打开登录」，在官方窗口完成授权，再点「重新检测」。一个平台即可使用。若未检测到已安装的客户端，可点「选择程序」手动指定可信的官方 EXE。
 3. 点新建对话，或选一个项目开始工作。点左下角「已用」查看每个平台的用量和重置倒计时。底栏显示各平台有效窗口中最高的已用比例。软件不附送账号、模型服务或额度。
+
+## 在对话中创建 Bot
+
+直接说「帮我创建一个叫游戏总监的 Bot，负责玩法设计和验收」。普通对话、子对话、分身、Bot 私聊和群聊都能用，无需开启调度或授予本地文件权限。群聊里可点名让一位成员来创建。
+
+新助手保存在本机，在「无项目」的 Bot 列表查看。同名不会覆盖。创建不会启动任务，也不会把原对话的记忆或项目授权复制给新助手。
 
 ## 群聊和团队读取文件
 
