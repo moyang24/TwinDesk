@@ -2,7 +2,7 @@
 
 Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按项目或独立对话工作，也能把一件事交给多位成员分工、复核。
 
-**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.12 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.12/TwinDesk-2.13.12-source.zip)
+**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.13 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.13/TwinDesk-2.13.13-source.zip)
 
 ## 第一次使用
 
@@ -12,7 +12,11 @@ Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按�
 
 ## 选段提问
 
-选中一条消息里的文字，点「添加到对话」可以连续引用多段，点「在侧边聊天中提问」可以把选段放进右侧当前聊天。右侧没开聊天时会新建空白分支。保留已有草稿和附件，不自动发送。
+选中一条消息里的文字，点「添加到对话」可以连续引用多段，点「在侧边聊天中提问」可以把选段放进右侧当前聊天。已有对话会保留原草稿和附件，不自动发送。
+
+右侧没有聊天时，自动打开「临时提问」。首次发送后才保留为子对话。发送前收起右栏或切换标签可以继续编辑，点 × 关闭标签或退出应用会丢弃临时内容，不进入回收站。手动新建的分支和已有对话仍按原规则保存草稿。
+
+同时打开多个临时提问时，标签会显示各自的引用片段。如果你主动在临时提问中创建独立工作树或文件检查点，关联的草稿会保留。
 
 想带上前文时，点击回答下方的分支按钮，选「从这里分身」。分身头像带蓝紫色双影和双人角标，后续消息独立。
 
