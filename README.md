@@ -2,7 +2,7 @@
 
 Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按项目或独立对话工作，也能把一件事交给多位成员分工、复核。
 
-**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.14 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.14/TwinDesk-2.13.14-source.zip)
+**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.15 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.15/TwinDesk-2.13.15-source.zip)
 
 ## 第一次使用
 
@@ -59,7 +59,7 @@ Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按�
 ## 常用功能
 
 - 拖动左侧对话或对话标签，放到同一项目的另一对话上，整棵分支会移到它下面。右键选「上移一级」可逐层升到顶层，也可以选「移动到…」搜索新上级。移动后可在底部提示中撤销。聊天、草稿、模型、权限和工作目录随原对话保留。蜂群成员与派发给 Bot 的任务需随所属对话一起移动。
-- Codex 提问支持逐题作答，选好后点「发送回答」。部分以列表给出选项的普通提问也能点选、补充说明或切回原文。
+- Codex 原生提问和最新回复中能识别的文字选择题都能点选。同一条回复有多组问题时，先选答案，再点「下一题」。可用题号切换、改选或补充文字，点「发送回答」一次提交。普通选择题可切回「原文」，也可以直接在输入框回答。
 
 - 复制资源管理器中的文件或文件夹，在输入框按 Ctrl+V 添加。也支持多选、拖入和「+」菜单。图片与小文本可随消息发送。PDF、Office、压缩包、大文件和文件夹以本地路径引用，读取遵循当前对话权限。群聊支持引用本地路径或把文本文件导入草稿。
 - 点击回复里的本地文件链接，可复制路径或在资源管理器中定位文件。启动脚本前请核对完整路径和来源。
