@@ -7,7 +7,7 @@ Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按�
 ## 第一次使用
 
 1. 在 Releases 的 Assets 区下载名称以 `-clean-win-x64.zip` 结尾的分享包。解压到可写文件夹，双击其中的 TwinDesk 程序。需要 Microsoft Edge WebView2，Windows 11 通常已安装。
-2. 左下角打开「连接与用量 → 新机配置」，选择 [Codex CLI](https://developers.openai.com/codex/cli/) 或 [Antigravity CLI](https://antigravity.google/docs/getting-started/)。安装后点「打开登录」，在官方窗口完成授权，再点「重新检测」。一个平台即可使用。
+2. 点左下角月亮或太阳左侧的仪表图标，在「新机配置」里选择 [Codex CLI](https://developers.openai.com/codex/cli/) 或 [Antigravity CLI](https://antigravity.google/docs/getting-started/)。安装后点「打开登录」，在官方窗口完成授权，再点「重新检测」。一个平台即可使用。若未检测到已安装的客户端，可点「选择程序」手动指定可信的官方 EXE。
 3. 点新建对话，或选一个项目开始工作。「账户用量」显示官方客户端提供的剩余额度和重置时间。软件不附送账号、模型服务或额度。
 
 ## 常用功能
@@ -16,6 +16,7 @@ Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按�
 - 无项目对话也能授权工作目录。自动审批由客户端执行。全电脑完全访问允许在当前系统账号权限内读写文件和执行命令，只适用于可信任务。
 - 输入 `/swarm` 和目标启动蜂群。侧栏按任务分组，展开工作与审核成员查看子对话。任务完成后可整组移入回收站。回收站默认跨日清理，重要对话建议归档。
 - 打开「设置 → 检查更新」，下载并校验后重启安装。程序会保留旧版本备份。更新不会跨电脑同步聊天、项目或登录信息。
+- 打开「设置 → 数据存储」查看、复制或更改数据目录。默认位置是 `%LOCALAPPDATA%\TwinDesk-1`。选好新位置后，下次启动复制并校验数据库，旧数据仍保留。项目和现有 Git 工作树留在原位。
 
 ## 发行与源码
 
