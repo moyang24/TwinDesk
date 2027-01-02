@@ -2,7 +2,7 @@
 
 Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按项目或独立对话工作，也能把一件事交给多位成员分工、复核。
 
-**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.18 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.18/TwinDesk-2.13.18-source.zip)
+**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.19 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.19/TwinDesk-2.13.19-source.zip)
 
 ## 第一次使用
 
@@ -37,6 +37,7 @@ Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按�
 - 「设置 → 提示音」可分别选择回答完成和需要确认时的音色。支持轻叮、水滴、木鱼、气泡和「猫娘 · 喵呜」人声，可试听、调整音量或只在后台播放。群聊按轮次提醒。关灯挂机和录音期间会暂停提示音。
 - 「设置 → 语音输入」可以选择 Windows 本地识别或 OpenAI 云端转写。后者需自行填写 API 密钥，按 API 单独计费。密钥保存在本机 Windows 凭据管理器。云端模式只在确认结束后提交音频，长录音分段转写。
 - 「OpenAI 识别语言」默认选「仅中文」，升级后无需重新填写密钥。多语言听写可改为「自动识别」。语言设置会应用到长录音的每一段，不能隔离旁人的声音。
+- 「OpenAI 转写前降噪」默认选「自动」。检测到持续底噪时，TwinDesk 在本机压低噪声再提交音频。噪声较重时可试「加强」，轻声变弱或设备已降噪时可选「关闭」。降噪随程序内置，不需要独立显卡或额外插件，不区分说话人。Windows 本地听写不受影响。
 - 点麦克风开始，看图、切换对话、切出窗口或超过两分钟都会继续录音。回到 TwinDesk 按 Enter、Ctrl+Shift+M 或再点麦克风结束，文字写回原对话草稿。按「取消」或在对话里按 Esc 放弃。预览图片时按 Esc 先关图。退出应用会停止录音。
 - 「设置 → 关灯挂机」提供可选扩展 AgentNight，点击下载后才会安装。先启动任务，桌面操作选「桌面模式」，纯后台任务可选「息屏模式」。建议先试用 10 秒，按本机 Esc 恢复。**关灯不会锁定电脑**，部分截图软件可能看到黑屏。请在可信环境使用，保持电脑供电和通风。扩展不代替审批，系统休眠、锁屏或重启仍可能中断任务。
 
