@@ -2,7 +2,7 @@
 
 Windows 上的多助手工作台。连接本机的 Codex 和 Antigravity，按项目或独立对话工作，也能把一件事交给多位成员分工、复核。
 
-**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.15 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.15/TwinDesk-2.13.15-source.zip)
+**[下载 Windows x64 稳定版](https://github.com/moyang24/TwinDesk/releases/latest)** · [下载 2.13.16 完整构建源码](https://github.com/moyang24/TwinDesk/releases/download/v2.13.16/TwinDesk-2.13.16-source.zip)
 
 ## 第一次使用
 
